@@ -62,7 +62,7 @@ document.addEventListener('DOMContentLoaded', function() {
     let currentSearch = '';
     let currentSort = 'discount';
     let showOnlyFavs = false;
-    let favorites = JSON.parse(localStorage.getItem('ScanRemise_favs') || '[]');
+    let favorites = JSON.parse(localStorage.getItem('scanremise_favs') || '[]');
 
     function updateCategoryCounts() {
         document.querySelectorAll('.cat-count').forEach(function(badge) {
@@ -175,7 +175,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     window.toggleFavorite = function(id) {
         favorites = favorites.includes(id) ? favorites.filter(function(f) { return f !== id; }) : favorites.concat([id]);
-        localStorage.setItem('ScanRemise_favs', JSON.stringify(favorites));
+        localStorage.setItem('scanremise_favs', JSON.stringify(favorites));
         updateCategoryCounts();
         updateDisplay();
     };
