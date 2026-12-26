@@ -17,7 +17,27 @@ const DEALS_DATA = [
         referencePrice: 0,
         image: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71ItU+nYPKL._AC_SL1500_.jpg",
         affiliateUrl: "https://link.amazon/B0hhrtAyj"
+    },    {
+        id: 2,
+        title: "Dierya x TMKB M1 Souris de Jeu sans Fil, Capteur Optique 24 000 DPI, Léger 90g, 6 Boutons Programmables, Éclairage RGB, Autonomie 180H, 2.4GHz/Bluetooth/USB-C Souris Gamer, Blanc",
+        category: "tech",
+        merchant: "Amazon",
+        price: 0,
+        referencePrice: 0,
+        image: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/611cHX30IlL._AC_SL1500_.jpg",
+        affiliateUrl: "https://link.amazon/B0dLFkeZt"
     },
+    {
+        id: 2,
+        title: "COLLE_ICI_LE_TITRE_DU_PRODUIT_AMAZON",
+        category: "tech",
+        merchant: "Amazon",
+        price: 0,
+        referencePrice: 0,
+        image: "COLLE_ICI_ADRESSE_IMAGE_AMAZON",
+        affiliateUrl: "COLLE_ICI_TON_LIEN_COURT_AMZN_TO"
+    },
+
 
     {
         id: 2,
