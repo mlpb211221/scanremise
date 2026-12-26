@@ -29,13 +29,13 @@ const DEALS_DATA = [
     },
     {
         id: 2,
-        title: "COLLE_ICI_LE_TITRE_DU_PRODUIT_AMAZON",
+        title: "TiMu Enceinte Bluetooth Puissante 30W, Haut-Parleur Portable Bluetooth 5.4, Basses Puissantes, Autonomie 24H, TWS, IPX7, AUX, Carte TF, Noir",
         category: "tech",
         merchant: "Amazon",
         price: 0,
         referencePrice: 0,
-        image: "COLLE_ICI_ADRESSE_IMAGE_AMAZON",
-        affiliateUrl: "COLLE_ICI_TON_LIEN_COURT_AMZN_TO"
+        image: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81LqpQIVdmL._AC_SL1500_.jpg",
+        affiliateUrl: "https://link.amazon/B0b102t7a"
     },
 
 
