@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScanRemise — Comparateur de vraies promotions vérifiées en France</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Mention légale obligatoire de transparence (Loi LCEN) -->
+    <div class="affiliation-banner">
+        Transparence : ScanRemise est un service gratuit. Nous pouvons percevoir une commission des marchands partenaires sur les achats éligibles, sans aucun surcoût pour vous.
+    </div>
+
+    <header id="main-header">
+        <div class="container header-top">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🏷️</span>
+                <span class="logo-text">Scan<strong>Remise</strong></span>
+                <span class="badge">100% Vérifié</span>
+            </a>
+            <div class="header-right">
+                <span class="header-tagline">Comparateur anti-fausses promotions</span>
+                <button id="fav-filter-btn" class="fav-nav-btn" title="Voir mes favoris">
+                    ❤️ Favoris <span id="fav-count" class="count-pill">0</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="categories-wrapper">
+            <div class="container categories-container">
+                <button class="scroll-arrow left hidden" id="scroll-left" aria-label="Défiler à gauche">‹</button>
+                
+                <nav class="categories-nav" id="categories-nav" aria-label="Catégories de produits">
+                    <div class="nav-indicator" id="nav-indicator"></div>
+                    <button class="filter-btn active" data-category="all">🔥 Tous <span class="cat-count" data-count="all"></span></button>
+                    <button class="filter-btn" data-category="tech">📱 High-Tech <span class="cat-count" data-count="tech"></span></button>
+                    <button class="filter-btn" data-category="gaming">🎮 Gaming <span class="cat-count" data-count="gaming"></span></button>
+                    <button class="filter-btn" data-category="vetements">👕 Vêtements <span class="cat-count" data-count="vetements"></span></button>
+                    <button class="filter-btn" data-category="maison">🛋️ Maison & Déco <span class="cat-count" data-count="maison"></span></button>
+                    <button class="filter-btn" data-category="electromenager">🧺 Électroménager <span class="cat-count" data-count="electromenager"></span></button>
+                    <button class="filter-btn" data-category="beaute">💄 Beauté & Santé <span class="cat-count" data-count="beaute"></span></button>
+                    <button class="filter-btn" data-category="sport">⚽ Sport & Loisirs <span class="cat-count" data-count="sport"></span></button>
+                    <button class="filter-btn" data-category="auto">🛠️ Auto & Brico <span class="cat-count" data-count="auto"></span></button>
+                    <button class="filter-btn" data-category="voyages">✈️ Voyages <span class="cat-count" data-count="voyages"></span></button>
+                </nav>
+
+                <button class="scroll-arrow right" id="scroll-right" aria-label="Défiler à droite">›</button>
+            </div>
+        </div>
+    </header>
+
+
+
+    <main>
+        <!-- Section Hero moderne -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-pill">🛡️ Protection anti-fausses promos (Directive Omnibus)</div>
+                <h2>Ne payez plus jamais
+                </br> une fausse réduction.
+                <p>Nous comparons les prix officiels sur les 30 derniers jours chez les plus grands marchands français pour ne retenir que les baisses de prix réelles.</p>
+
+                <!-- Barre de recherche & Tri -->
+                <div class="controls-bar">
+                    <div class="search-box">
+                        <span class="search-icon">🔍</span>
+                        <input type="text" id="search-input" placeholder="Rechercher un produit, une marque, un marchand...">
+                    </div>
+                    <select id="sort-select" aria-label="Trier les offres">
+                        <option value="discount">Trier par : Plus grosse remise (%)</option>
+                        <option value="price-asc">Prix : Croissant</option>
+                        <option value="price-desc">Prix : Décroissant</option>
+                    </select>
+                </div>
+
+                <!-- Barre de réassurance (Trust Badges) -->
+                <div class="trust-bar">
+                    <div class="trust-item">✅ <strong>Prix contrôlés sur 30j</strong></div>
+                    <div class="trust-item">🏪 <strong>Marchands officiels uniquement</strong></div>
+                    <div class="trust-item">🔒 <strong>100 % Gratuit & sans inscription</strong></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Compteur et Grille des bons plans -->
+        <section class="container deals-section">
+            <div class="results-header">
+                <span id="results-count">Chargement des offres...</span>
+                <span class="update-info">Dernière vérification : Aujourd'hui</span>
+            </div>
+            <div id="deals-grid" class="deals-grid"></div>
+        </section>
+
+        <!-- Section Pédagogique pour inspirer confiance -->
+        <section class="how-it-works">
+            <div class="container">
+                <h3>Pourquoi faire confiance à ScanRemise ?</h3>
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <div class="step-num">1</div>
+                        <h4>Élimination des prix gonflés</h4>
+                        <p>De nombreux sites augmentent leurs tarifs juste avant les promotions. Nous vérifions le prix le plus bas pratiqué sur les 30 derniers jours.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-num">2</div>
+                        <h4>Vendeurs certifiés</h4>
+                        <p>Vous êtes redirigé directement vers les boutiques officielles (Fnac, Darty, Amazon, La Redoute...) avec toutes les garanties constructeur.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-num">3</div>
+                        <h4>Un modèle 100 % transparent</h4>
+                        <p>Le site est gratuit. Si vous achetez un produit via nos liens, le marchand nous reverse une petite commission sans changer votre prix.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div>
+                <p><strong>ScanRemise</strong> — Comparateur de promotions vérifiées.</p>
+                <p class="footer-sub">&copy; 2026 ScanRemise. Tous droits réservés.</p>
+            </div>
+            <div class="footer-links">
+                <a href="mentions-legales.html">Mentions Légales & RGPD</a>
+                <button id="manage-cookies" class="link-btn">Gérer mes cookies</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bandeau RGPD Conforme (CNIL) -->
+    <div id="cookie-banner" class="cookie-banner hidden">
+        <div class="cookie-text">
+            <strong>Respect de votre vie privée (RGPD) :</strong> Nous utilisons des cookies de mesure d'audience et d'affiliation uniquement avec votre accord.
+        </div>
+        <div class="cookie-actions">
+            <button id="reject-cookies" class="btn-secondary">Continuer sans accepter</button>
+            <button id="accept-cookies" class="btn-primary">Tout accepter</button>
+        </div>
+    </div>
+
+    <script src="deals.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
