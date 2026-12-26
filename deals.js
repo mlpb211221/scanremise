@@ -48,4 +48,5 @@ const DEALS_DATA = [
         image: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71kUswTsRTL._AC_SL1500_.jpg",
         affiliateUrl: "https://link.amazon/B04pPZyY3"
     },
+    ];
 
