@@ -8,7 +8,17 @@ const DEALS_DATA = [
         referencePrice: 0,
         image: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71qEGRk6jeL._AC_SL1500_.jpg",
         affiliateUrl: "https://link.amazon/B069OEc0v"
+    },    {
+        id: 2,
+        title: "Fullluwaa Boxer Homme Coton Lot de 8, Doux Confortable, Ceinture Élastique",
+        category: "vetements",
+        merchant: "Amazon",
+        price: 0,
+        referencePrice: 0,
+        image: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71ItU+nYPKL._AC_SL1500_.jpg",
+        affiliateUrl: "https://link.amazon/B0hhrtAyj"
     },
+
     {
         id: 2,
         title: "Smartphone 5G 256 Go - Écran OLED 120Hz",
