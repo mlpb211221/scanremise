@@ -1,0 +1,33 @@
+name: Mise à jour automatique des bons plans
+
+on:
+  schedule:
+    - cron: '0 */2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-deals:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer les fichiers du site
+        uses: actions/checkout@v4
+
+      - name: Installer Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Mettre à jour les promotions vérifiées
+        env:
+          AFFILIATE_FEED_URL: ${{ secrets.AFFILIATE_FEED_URL }}
+        run: node update-deals.js
+
+      - name: Publier les nouvelles offres sur le site
+        run: |
+          git config user.name "ScanRemise Bot"
+          git config user.email "bot@scanremise.fr"
+          git add deals.js
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Mise à jour automatique des promos" && git push)
