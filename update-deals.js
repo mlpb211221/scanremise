@@ -25,7 +25,7 @@ async function fetchAndGenerateDeals() {
         const awinDeals = rawData
             .filter(item => {
                 const price = parseFloat(item.search_price);
-                const oldPrice = parseFloat(item.rrp_price);
+                const oldPrice = parseFloat(item.store_price || item.rrp_price);
                 if (!price || !oldPrice || oldPrice <= price) return false;
                 
                 const discount = ((oldPrice - price) / oldPrice) * 100;
@@ -33,12 +33,12 @@ async function fetchAndGenerateDeals() {
             })
             .slice(0, 80)
             .map((item, index) => ({
-                id: 1000 + index, // Commence à 1000 pour ne pas écraser tes produits Amazon
+                id: 1000 + index,
                 title: item.product_name,
                 category: detectCategory(item.product_name, item.category_name || ''),
                 merchant: item.merchant_name,
                 price: parseFloat(item.search_price),
-                referencePrice: parseFloat(item.rrp_price),
+                referencePrice: parseFloat(item.store_price || item.rrp_price),
                 image: item.merchant_image_url,
                 affiliateUrl: item.aw_deep_link
             }));
