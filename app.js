@@ -114,13 +114,13 @@ document.addEventListener('DOMContentLoaded', function() {
 
             const priceHTML = hasFixedPrice
                 ? '<div class="price-row"><span class="current-price">' + deal.price.toFixed(2) + ' €</span><span class="old-price">' + deal.referencePrice.toFixed(2) + ' €</span></div><span class="savings-text">Vous économisez ' + savings + ' €</span><span class="omnibus-note">Prix le plus bas avant promo : ' + deal.referencePrice.toFixed(2) + ' €</span>'
-                : '<div class="price-row"><span class="current-price" style="font-size: 1.15rem; color: var(--primary);">Prix promo en direct</span></div><span class="omnibus-note">Vérifier le tarif actuel et les offres sur Amazon'</span>';
+                : '<div class="price-row"><span class="current-price" style="font-size: 1.15rem; color: var(--primary);">Tarif en direct</span></div><span class="omnibus-note">Vérifier le tarif actuel sur ' + deal.merchant + '</span>';
 
             return '<article class="deal-card">' +
                 '<div>' +
                     '<div class="deal-header">' +
                         '<span class="merchant-pill">' + deal.merchant + '</span>' +
-                        '<span class="discount-badge">' + (hasFixedPrice ? '-' + discount + '%' : 'OFFRE FLASH') + '</span>' +
+                        '<span class="discount-badge">' + (hasFixedPrice ? '-' + discount + '%' : 'SÉLECTION') + '</span>' +
                     '</div>' +
                     '<div class="deal-img-wrapper">' +
                         '<img src="' + deal.image + '" alt="' + deal.title + '" class="deal-img" loading="lazy">' +
