@@ -21,13 +21,13 @@ const DEALS_DATA = [
     },
     {
         id: 3,
-        title: "Dierya x TMKB M1 Souris de Jeu sans Fil, Capteur Optique 24 000 DPI, Léger 90g, 6 Boutons Programmables, Éclairage RGB, Autonomie 180H, 2.4GHz/Bluetooth/USB-C Souris Gamer, Blanc",
+        title: "Sony DualSense V2 Noir Bluetooth/USB Manette de Jeu Analogique/Numérique Android, Mac, PC, PlayStation 5, iOS",
         category: "gaming",
         merchant: "Amazon",
         price: 0,
         referencePrice: 0,
-        image: "https://media-amazon.com",
-        affiliateUrl: "https://amzn.to"
+        image: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51Y-9ieasVL._AC_SL1500_.jpg",
+        affiliateUrl: "https://link.amazon/B0htILeYQ"
     },
     {
         id: 4,
