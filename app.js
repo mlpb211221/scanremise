@@ -114,7 +114,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
             const priceHTML = hasFixedPrice
                 ? '<div class="price-row"><span class="current-price">' + deal.price.toFixed(2) + ' €</span><span class="old-price">' + deal.referencePrice.toFixed(2) + ' €</span></div><span class="savings-text">Vous économisez ' + savings + ' €</span><span class="omnibus-note">Prix le plus bas avant promo : ' + deal.referencePrice.toFixed(2) + ' €</span>'
-                : '<div class="price-row"><span class="current-price" style="font-size: 1.15rem; color: var(--primary);">Prix promo en direct</span></div><span class="omnibus-note">Voir le tarif réduit directement sur ' + deal.merchant + '</span>';
+                : '<div class="price-row"><span class="current-price" style="font-size: 1.15rem; color: var(--primary);">Prix promo en direct</span></div><span class="omnibus-note">Vérifier le tarif actuel et les offres sur Amazon'</span>';
 
             return '<article class="deal-card">' +
                 '<div>' +
