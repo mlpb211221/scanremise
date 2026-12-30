@@ -16,8 +16,8 @@ const DEALS_DATA = [
         merchant: "Amazon",
         price: 0,
         referencePrice: 0,
-        image: "https://media-amazon.com",
-        affiliateUrl: "https://amzn.to"
+        image: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71Rz7rMN8ZL._AC_SL1500_.jpg",
+        affiliateUrl: "https://link.amazon/A0b0nUFfj"
     },
     {
         id: 3,
@@ -31,23 +31,23 @@ const DEALS_DATA = [
     },
     {
         id: 4,
-        title: "TiMu Enceinte Bluetooth Puissante 30W, Haut-Parleur Portable Bluetooth 5.4, Basses Puissantes, Autonomie 24H, TWS, IPX7, AUX, Carte TF, Noir",
+        title: "Ecouteurs Bluetooth sans Fil, Écouteurs sans Fil Bluetooth 5.4, 6 Micro ENC Anti Bruit, Basses Puissantes, 60H de Lecture, étanchéité IP5, Oreillette pour iphone Android (Noir Profond)",
         category: "tech",
         merchant: "Amazon",
         price: 0,
         referencePrice: 0,
-        image: "https://media-amazon.com",
-        affiliateUrl: "https://amzn.to"
+        image: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61Mhkyy1OoL._AC_SL1500_.jpg",
+        affiliateUrl: "https://link.amazon/B03Bcveiw"
     },
     {
         id: 5,
-        title: "Mélangeur Vortex 5200 tr/min - Mini Mélangeur Électrique avec Ventouses",
-        category: "auto",
+        title: "Planche de pompes 24 en 1, pliable, multifonction, pour pompes - Pour bar, maison, gymnastique, gymnastique - Équipement de fitness pour la maison - Entraînement de la poitrine",
+        category: "sport",
         merchant: "Amazon",
         price: 0,
         referencePrice: 0,
-        image: "https://media-amazon.com",
-        affiliateUrl: "https://amzn.to"
+        image: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71TleJTsRTL._AC_SL1500_.jpg",
+        affiliateUrl: "https://link.amazon/B0feFG7da"
     },
     {
         id: 6,
@@ -56,7 +56,7 @@ const DEALS_DATA = [
         merchant: "Amazon",
         price: 0,
         referencePrice: 0,
-        image: "https://media-amazon.com",
-        affiliateUrl: "https://amzn.to"
+        image: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41Sn9HPFZFL._AC_SL1001_.jpg",
+        affiliateUrl: "https://link.amazon/B0ggtRyrG"
     }
 ];
