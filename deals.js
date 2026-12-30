@@ -2,7 +2,7 @@ const DEALS_DATA = [
     {
         id: 1,
         title: "Air Fryer 12L 2 Compartiments - 2600W Friteuse à Air, XXL Friteuse Sans Huile avec Double Résistance en Haut et en Bas, 13-en-1 Airfryer avec Fenêtre Indépendante et Éclairage, Flexible 1 ou 2 Zones",
-        category: "électroménager",
+        category: "electromenager",
         merchant: "Amazon",
         price: 0,
         referencePrice: 0,
