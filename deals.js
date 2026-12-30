@@ -58,5 +58,45 @@ const DEALS_DATA = [
         referencePrice: 0,
         image: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41Sn9HPFZFL._AC_SL1001_.jpg",
         affiliateUrl: "https://link.amazon/B0ggtRyrG"
-    }
+    },
+    {
+        id: 7,
+        title: "Tapo Ruban LED Connecté WiFi 5m, LED chambre RGBIC Multicolore L920-5",
+        category: "maison",
+        merchant: "Amazon",
+        price: 0,
+        referencePrice: 0,
+        image: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61Xf1CeFeKL._AC_SL1000_.jpg",
+        affiliateUrl: "https://link.amazon/B0a4bElXw"
+    },
+    {
+        id: 8,
+        title: "Amazon Echo Dot Max (nouvelle génération), Graphite",
+        category: "maison",
+        merchant: "Amazon",
+        price: 0,
+        referencePrice: 0,
+        image: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71r-11mDtXL._AC_SL1500_.jpg",
+        affiliateUrl: "https://link.amazon/B0cduU9aC"
+    },
+    {
+        id: 9,
+        title: "Imou 2K(3MP) Lot de 2 Caméras Surveillance WiFi Intérieur 360° Connectée",
+        category: "maison",
+        merchant: "Amazon",
+        price: 0,
+        referencePrice: 0,
+        image: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51C5EqVilLL._AC_SL1500_.jpg",
+        affiliateUrl: "https://link.amazon/B08UO0dvx"
+    },
+    {
+        id: 10,
+        title: "ACED Lampe lune 3D Lampe de lune 2026 Mise à niveau 128 Couleur, 15 CM [Classe énergétique G]",
+        category: "maison",
+        merchant: "Amazon",
+        price: 0,
+        referencePrice: 0,
+        image: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71aE3q2tTxL._AC_SL1500_.jpg",
+        affiliateUrl: "https://link.amazon/B0cVHxe7C"
+    },
 ];
