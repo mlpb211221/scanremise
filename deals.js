@@ -1,4 +1,4 @@
-// Généré automatiquement le 01/01/2027 06:50:22
+// Généré automatiquement le 01/01/2027 08:41:09
 const DEALS_DATA = [
     {
         "id": 1,
